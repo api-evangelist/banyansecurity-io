@@ -64,5 +64,134 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Banyan Security is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by unusual-ventures) and added to the network as a stub for full-pipeline profiling.
-- https://www.banyansecurity.io/
+Banyan Security was a cloud‑based Zero Trust Network Access (ZTNA) provider offering a SaaS solution that enabled secure remote access, application segmentation, and identity‑centric security for enterprises. In 2024 SonicWall acquired Banyan Security, integrating its technology into SonicWall’s SASE portfolio to enhance threat‑defense and simplify management for MSPs and large organizations. The company’s platform provided granular policy controls, cloud‑native management, and rapid deployment, positioning it as a key component of modern zero‑trust architectures.
+
+**Areas:** Company · Security · Zero-Trust · SaaS · Network-Access
+
+## Banyan Security on APIs.io
+
+Everything profiled for Banyan Security is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/banyansecurity-io/](https://apis.io/providers/banyansecurity-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (18)
+
+- [Banyan Security Access Tier API](https://apis.io/apis/banyansecurity-io/banyansecurity-io-access-tier-api/) — The access_tier API from Banyan Security, for access_tier.
+- [Banyan Security Access Tier Group API](https://apis.io/apis/banyansecurity-io/banyansecurity-io-access-tier-group-api/) — The access_tier_group API from Banyan Security, for access_tier_group.
+- [Banyan Security API Key API](https://apis.io/apis/banyansecurity-io/banyansecurity-io-api-key-api/) — The api_key API from Banyan Security, for api_key.
+- [Banyan Security Audit Log API](https://apis.io/apis/banyansecurity-io/banyansecurity-io-audit-log-api/) — The audit_log API from Banyan Security, for audit_log.
+- [Banyan Security Bundle API](https://apis.io/apis/banyansecurity-io/banyansecurity-io-bundle-api/) — The bundle API from Banyan Security, for bundle.
+- [Banyan Security Cloud Resource API](https://apis.io/apis/banyansecurity-io/banyansecurity-io-cloud-resource-api/) — The cloud_resource API from Banyan Security, for cloud_resource.
+- [Banyan Security Cloud Resource Service API](https://apis.io/apis/banyansecurity-io/banyansecurity-io-cloud-resource-service-api/) — The cloud_resource_service API from Banyan Security, for cloud_resource_service.
+- [Banyan Security Device API](https://apis.io/apis/banyansecurity-io/banyansecurity-io-device-api/) — The device API from Banyan Security, for device.
+- [Banyan Security Enduser API](https://apis.io/apis/banyansecurity-io/banyansecurity-io-enduser-api/) — The enduser API from Banyan Security, for enduser.
+- [Banyan Security Event API](https://apis.io/apis/banyansecurity-io/banyansecurity-io-event-api/) — The event API from Banyan Security, for event.
+- [Banyan Security Registered Service API](https://apis.io/apis/banyansecurity-io/banyansecurity-io-registered-service-api/) — The registered_service API from Banyan Security, for registered_service.
+- [Banyan Security Saasapp API](https://apis.io/apis/banyansecurity-io/banyansecurity-io-saasapp-api/) — The saasapp API from Banyan Security, for saasapp.
+- [Banyan Security Satellite API](https://apis.io/apis/banyansecurity-io/banyansecurity-io-satellite-api/) — The satellite API from Banyan Security, for satellite.
+- [Banyan Security Security Policy API](https://apis.io/apis/banyansecurity-io/banyansecurity-io-security-policy-api/) — The security_policy API from Banyan Security, for security_policy.
+- [Banyan Security Security Role API](https://apis.io/apis/banyansecurity-io/banyansecurity-io-security-role-api/) — The security_role API from Banyan Security, for security_role.
+- [Banyan Security Service Tunnel API](https://apis.io/apis/banyansecurity-io/banyansecurity-io-service-tunnel-api/) — The service_tunnel API from Banyan Security, for service_tunnel.
+- [Banyan Security Threat Profile API](https://apis.io/apis/banyansecurity-io/banyansecurity-io-threat-profile-api/) — The threat_profile API from Banyan Security, for threat_profile.
+- [Banyan Security Trustscore API](https://apis.io/apis/banyansecurity-io/banyansecurity-io-trustscore-api/) — The trustscore API from Banyan Security, for trustscore.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Banyan Security Agentic Access](https://apis.io/agentic-access/banyansecurity-io/banyansecurity-io-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Banyansecurity Io Context](https://apis.io/jsonld/banyansecurity-io/banyansecurity-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Banyan Security API Rules](https://apis.io/rules/banyansecurity-io/banyansecurity-io-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Banyan Security Authentication](https://apis.io/security/banyansecurity-io/banyansecurity-io-authentication/)
+- [Banyan Security Domain Security](https://apis.io/security/banyansecurity-io/banyansecurity-io-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.banyansecurity.io/)
+- [Documentation](https://docs.banyansecurity.io/)
+- [Getting started](https://cse-docs.sonicwall.com/docs/quickstart/)
+- [API reference](https://cse-docs.sonicwall.com/docs/api-guide/spec/)
+- [Changelog](https://docs.banyansecurity.io/docs/release-notes)
+- [Trust centre](https://trust.sonicwall.com)
+- [GitHub](https://github.com/banyansecurity)
+
+## API Evangelist rating
+
+**Kin Score 42.8** — developing · rubric 0.34.0 · scored 2026-12-10
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 57.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 19.0 |
+| Developer ergonomics | 46.5 |
+| Access clarity | 6.4 |
+
+**Agent readiness 33.2** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 15.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/banyansecurity-io/](https://apis.io/providers/banyansecurity-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Banyan Security: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/banyansecurity-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
